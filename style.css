@@ -1,0 +1,61 @@
+body {
+    font-family: Arial;
+    text-align: center;
+    background: black;
+}
+
+.section-1 {
+    display: flex;
+    justify-content: space-around;
+    margin: 15px;
+}
+
+.infoBox {
+    background: #575757;
+    color: white;
+    padding: 10px;
+    border-radius: 6px;
+    width: 30%;
+    font-weight: bolder;    
+}
+
+.card {
+    width: 250px;
+    margin: 10px auto;
+    color: white;
+    border-radius: 8px;
+    padding: 10px;
+}
+
+.green {
+    background: #28a745;
+}
+
+.red {
+    background: #dc3545;
+}
+
+#name{
+    background-color: #575757;
+    width: 300px;
+    height: 30px;
+    padding: 7px;
+    border-radius: 10px;
+    color: white;
+}
+#price{
+    background-color: #575757;
+    width: 300px;
+    height: 30px;
+    padding: 7px;
+    border-radius: 10px;
+    color: white;
+}
+#desc{
+    background-color: #575757;
+    width: 300px;
+    height: 130px;
+    padding: 7px;
+    border-radius: 10px;
+    color: white;
+}
