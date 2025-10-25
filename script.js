@@ -1,4 +1,3 @@
-// Get DOM elements
 const expDiv = document.getElementById("expenses");
 const salesDiv = document.getElementById("sales");
 const profDiv = document.getElementById("profit");
@@ -11,7 +10,6 @@ let expenses = 0;
 let sales = 0;
 let profit = 0;
 
-// Function to create a card
 function makeCard(color, title, price, desc) {
   const card = document.createElement("div");
   card.style.backgroundColor = color;
@@ -28,7 +26,6 @@ function makeCard(color, title, price, desc) {
   resultDiv.prepend(card);
 }
 
-// BUY button click
 buyBtn.onclick = () => {
   const name = document.getElementById("name").value.trim();
   const price = parseFloat(document.getElementById("price").value);
@@ -36,13 +33,12 @@ buyBtn.onclick = () => {
 
   if (!name || isNaN(price)) return alert("Please enter valid details!");
 
-  expenses += price; // increase total expenses
+  expenses += price;
   expDiv.textContent = `Expenses: $${expenses}`;
   
   makeCard("red", `Bought: ${name}`, price, desc);
 };
 
-// SELL button click
 sellBtn.onclick = () => {
   const name = document.getElementById("name").value.trim();
   const price = parseFloat(document.getElementById("price").value);
@@ -50,11 +46,12 @@ sellBtn.onclick = () => {
 
   if (!name || isNaN(price)) return alert("Please enter valid details!");
 
-  sales += price;  // increase total sales
-  profit += price; // (no cost deduction, as per your request)
+  sales += price;  
+  profit += price;
 
   salesDiv.textContent = `Sales: $${sales}`;
   profDiv.textContent = `Profit: $${profit}`;
   
   makeCard("green", `Sold: ${name}`, price, desc);
 };
+  
